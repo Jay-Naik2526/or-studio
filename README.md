@@ -18,6 +18,11 @@
 </p>
 
 <p align="center">
+  <img src="docs/demo.gif" alt="OR/Studio stepping through a dual simplex solve: each pivot comes with a plain-language reason and the rule applied" width="100%" />
+  <br /><sub>A real solve, stepped through: every pivot comes with its reason and the rule that was applied.</sub>
+</p>
+
+<p align="center">
   <b><a href="https://or-studio.antideploy.app/">Open the app →</a></b> &nbsp;·&nbsp; no install, no account, works offline once loaded
 </p>
 
