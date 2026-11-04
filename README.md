@@ -7,7 +7,7 @@
   <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-d4ff4d?labelColor=07101e&style=flat-square" />
   <img alt="Vite 6" src="https://img.shields.io/badge/Vite-6-d4ff4d?labelColor=07101e&style=flat-square" />
   <img alt="Tailwind 4" src="https://img.shields.io/badge/Tailwind-4-d4ff4d?labelColor=07101e&style=flat-square" />
-  <img alt="174 tests" src="https://img.shields.io/badge/tests-174%20passing-d4ff4d?labelColor=07101e&style=flat-square" />
+  <img alt="452 tests" src="https://img.shields.io/badge/tests-452%20passing-d4ff4d?labelColor=07101e&style=flat-square" />
   <img alt="Works offline" src="https://img.shields.io/badge/works-offline-d4ff4d?labelColor=07101e&style=flat-square" />
   <img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-d4ff4d?labelColor=07101e&style=flat-square" />
 </p>
@@ -15,6 +15,10 @@
 <p align="center">
   <b>OR/Studio</b> is a free, offline, in-browser <b>Operations Research workbench</b>.<br />
   Thirteen solvers, exact fractions, and every step shown <i>and explained</i> — a modern replacement for TORA.
+</p>
+
+<p align="center">
+  <b><a href="https://or-studio.antideploy.app/">Open the app →</a></b> &nbsp;·&nbsp; no install, no account, works offline once loaded
 </p>
 
 ---
@@ -52,7 +56,7 @@ Most solvers hand you an answer. OR/Studio hands you the **working**: each table
 | **Simulation** | Seedable generators · Monte Carlo with confidence intervals · Multi-server discrete-event queue · Demand tables with random-number intervals · Inventory simulation · Random-number lab (mid-square, LCG, chi-square test) |
 | **Job sequencing** | Johnson's rule for two machines · Three-machine reduction · CDS heuristic for m machines · Exact search · Gantt chart with idle times |
 
-Plus a **user guide** (PDF, readable inside the app and downloadable), **hover explanations** for every short form, and a **problem library** of 60+ worked textbook problems, each re-solved and checked by the test suite.
+Plus a **user guide** (PDF, readable inside the app and downloadable), **hover explanations** for every short form, and a **problem library** of 66 worked textbook problems, each re-solved and checked by the test suite.
 
 ## Export, save and share
 
@@ -60,6 +64,10 @@ Plus a **user guide** (PDF, readable inside the app and downloadable), **hover e
 - **LaTeX**, **PNG**, **CSV**, **JSON**, and a self-contained **HTML** report.
 - **Save** named models in the browser (rename, delete, download), **open** them again, or **share a link** that carries the whole model in the URL.
 - **Autosave** per module, **presentation mode** for classrooms, light and dark themes.
+
+## Who it is for
+
+Students taking an Operations Research course who want to see *why* each step happens, check homework by hand, or present a worked solution to a class. It is built and maintained by one person (a B.Tech student), so issues and pull requests are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Quick start
 
@@ -93,7 +101,7 @@ The solvers are pure TypeScript with no UI dependency, and they are tested again
 - **Integer programs and assignment** — exhaustive enumeration.
 - **Transportation, max flow and games** — re-formulated as LPs and compared.
 - **Shortest paths and spanning trees** — Dijkstra, Bellman–Ford and Floyd–Warshall must agree; Kruskal and Prim must agree.
-- **The problem library** — every `check` value in all 55 problems is re-derived.
+- **The problem library** — every `check` value in all 66 problems is re-derived.
 
 Inputs have been fuzzed with empty, negative, huge, `1/0` and non-numeric values: no module may crash or freeze the page.
 
