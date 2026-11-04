@@ -65,6 +65,16 @@ Plus a **user guide** (PDF, readable inside the app and downloadable), **hover e
 - **Save** named models in the browser (rename, delete, download), **open** them again, or **share a link** that carries the whole model in the URL.
 - **Autosave** per module, **presentation mode** for classrooms, light and dark themes.
 
+## Why not just use TORA?
+
+TORA is the classic Windows program that goes with Taha's textbook. OR/Studio is built for the same coursework, with a different focus:
+
+- **Nothing to install.** It runs in any modern browser on Windows, macOS, Linux, Chromebook or a phone, and works offline once loaded.
+- **The reasoning, not only the result.** Every tableau, ratio test and pivot comes with a plain-language reason and the rule that was applied.
+- **Learn by doing.** In tutor mode you choose the entering variable and the leaving row yourself, and a wrong move is explained. In diff mode you type your own working and it finds the first step where you diverged.
+- **Exact answers.** Fractions are exact, so the numbers in a tableau match what you get by hand.
+- **Share and export.** A link carries the whole model, and you can export a print-ready PDF, LaTeX, PNG, CSV or JSON.
+
 ## Who it is for
 
 Students taking an Operations Research course who want to see *why* each step happens, check homework by hand, or present a worked solution to a class. It is built and maintained by one person (a B.Tech student), so issues and pull requests are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
