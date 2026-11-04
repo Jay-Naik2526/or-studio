@@ -26,6 +26,10 @@
   <b><a href="https://or-studio.antideploy.app/">Open the app →</a></b> &nbsp;·&nbsp; no install, no account, works offline once loaded
 </p>
 
+<p align="center">
+  <a href="https://dev.to/jaynaik2526/i-built-a-free-offline-replacement-for-tora-that-explains-every-simplex-step-4j0n">Read how it was built and tested →</a>
+</p>
+
 ---
 
 ## Why OR/Studio
